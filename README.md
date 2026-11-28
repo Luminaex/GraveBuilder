@@ -28,7 +28,14 @@ Requires [GraveFramework](https://github.com/Luminaex/GraveFramework) — instal
   list. Click **RELOAD MODS** on the main menu's Mods page afterwards (the framework's
   hot-reload) to pick it up without restarting.
 - **Parts library** — save/load a clipboard selection as a reusable named piece
-  (`content/parts/<name>.json`) to build up a kit of reusable map fragments.
+  (`content/parts/<name>.json`) to build up a kit of reusable map fragments. Ships with six
+  starter parts already in it: an ore vein, a Gold/Purple deposit cluster, a shard cache (one
+  of each pickup tile), a hazard pocket (one of each hidden-enemy tile), an alternating-colour
+  ring wall, and a plain connector strip.
+- **A challenge map out of the box** — "The Sunken Vault" ships as a real contract in the
+  CUSTOM MAPS section from first install: a hex disc split into six ore-colour pie slices, a
+  hazard ring guarding the middle approach (with two narrow gates to get through), and a
+  four-shard-type vault at the dead centre, sealed behind every other band.
 - **Load an image** — "Load Image" in the library view turns a PNG or JPEG into a map, matched
   to the five real ore colours (with optional dithering) or by brightness alone, with
   transparent pixels as gaps. Replaces the current map as one undoable step, so settings are

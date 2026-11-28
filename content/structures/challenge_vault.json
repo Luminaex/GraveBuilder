@@ -1,0 +1,82 @@
+{
+  "id": "challenge_vault",
+  "display_name": "The Sunken Vault",
+  "description": "A sealed ore vault ringed with old mining-automation defences. Someone wanted whatever's at the centre to stay there.",
+  "cells_file": "challenge_vault_cells.json",
+  "starting_money": 750,
+  "sealed_layers": true,
+  "bands": [
+    {
+      "layer": 1,
+      "outer_frac": 1.0,
+      "hp_sealed": 75,
+      "special_1": 0,
+      "special_2": 0,
+      "special_3": 0,
+      "meta_1": 0,
+      "explosive": 0,
+      "lightning": 0,
+      "void": 0,
+      "swarm": 0,
+      "unsealed_look": 0
+    },
+    {
+      "layer": 2,
+      "outer_frac": 0.8,
+      "hp_sealed": 110,
+      "special_1": 0,
+      "special_2": 0,
+      "special_3": 0,
+      "meta_1": 0,
+      "explosive": 0,
+      "lightning": 0,
+      "void": 0,
+      "swarm": 0,
+      "unsealed_look": 0
+    },
+    {
+      "layer": 3,
+      "outer_frac": 0.6,
+      "hp_sealed": 150,
+      "special_1": 0,
+      "special_2": 0,
+      "special_3": 0,
+      "meta_1": 0,
+      "explosive": 0,
+      "lightning": 0,
+      "void": 0,
+      "swarm": 0,
+      "unsealed_look": 0
+    },
+    {
+      "layer": 4,
+      "outer_frac": 0.4,
+      "hp_sealed": 200,
+      "special_1": 0,
+      "special_2": 0,
+      "special_3": 0,
+      "meta_1": 0,
+      "explosive": 0,
+      "lightning": 0,
+      "void": 0,
+      "swarm": 0,
+      "unsealed_look": 0
+    },
+    {
+      "layer": 5,
+      "outer_frac": 0.2,
+      "hp_sealed": 260,
+      "special_1": 0,
+      "special_2": 0,
+      "special_3": 0,
+      "meta_1": 0,
+      "explosive": 0,
+      "lightning": 0,
+      "void": 0,
+      "swarm": 0,
+      "unsealed_look": 0
+    }
+  ],
+  "glyph_count": 0,
+  "green_count": -1
+}

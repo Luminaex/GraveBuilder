@@ -1,0 +1,61 @@
+{
+  "name": "Hazard Pocket",
+  "cells": [
+    {
+      "q": 0,
+      "r": -1,
+      "cell": {
+        "layer": 1,
+        "tile": "swarm"
+      }
+    },
+    {
+      "q": 1,
+      "r": -1,
+      "cell": {
+        "layer": 1,
+        "tile": "substrate"
+      }
+    },
+    {
+      "q": -1,
+      "r": 0,
+      "cell": {
+        "layer": 1,
+        "tile": "substrate"
+      }
+    },
+    {
+      "q": 0,
+      "r": 0,
+      "cell": {
+        "layer": 1,
+        "tile": "explosive"
+      }
+    },
+    {
+      "q": 1,
+      "r": 0,
+      "cell": {
+        "layer": 1,
+        "tile": "void"
+      }
+    },
+    {
+      "q": -1,
+      "r": 1,
+      "cell": {
+        "layer": 1,
+        "tile": "lightning"
+      }
+    },
+    {
+      "q": 0,
+      "r": 1,
+      "cell": {
+        "layer": 1,
+        "tile": "substrate"
+      }
+    }
+  ]
+}

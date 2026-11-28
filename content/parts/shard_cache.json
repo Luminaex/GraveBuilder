@@ -1,0 +1,61 @@
+{
+  "name": "Shard Cache",
+  "cells": [
+    {
+      "q": 0,
+      "r": -1,
+      "cell": {
+        "layer": 1,
+        "tile": "meta_1"
+      }
+    },
+    {
+      "q": 1,
+      "r": -1,
+      "cell": {
+        "layer": 1,
+        "tile": "substrate"
+      }
+    },
+    {
+      "q": -1,
+      "r": 0,
+      "cell": {
+        "layer": 1,
+        "tile": "substrate"
+      }
+    },
+    {
+      "q": 0,
+      "r": 0,
+      "cell": {
+        "layer": 1,
+        "tile": "special_1"
+      }
+    },
+    {
+      "q": 1,
+      "r": 0,
+      "cell": {
+        "layer": 1,
+        "tile": "special_3"
+      }
+    },
+    {
+      "q": -1,
+      "r": 1,
+      "cell": {
+        "layer": 1,
+        "tile": "special_2"
+      }
+    },
+    {
+      "q": 0,
+      "r": 1,
+      "cell": {
+        "layer": 1,
+        "tile": "substrate"
+      }
+    }
+  ]
+}

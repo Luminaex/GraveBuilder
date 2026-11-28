@@ -1,0 +1,77 @@
+{
+  "name": "Ore Vein (Small)",
+  "cells": [
+    {
+      "q": 7,
+      "r": -4,
+      "cell": {
+        "layer": 2,
+        "tile": "substrate"
+      }
+    },
+    {
+      "q": 4,
+      "r": -3,
+      "cell": {
+        "layer": 2,
+        "tile": "substrate"
+      }
+    },
+    {
+      "q": 5,
+      "r": -3,
+      "cell": {
+        "layer": 2,
+        "tile": "substrate"
+      }
+    },
+    {
+      "q": 6,
+      "r": -3,
+      "cell": {
+        "layer": 2,
+        "tile": "substrate"
+      }
+    },
+    {
+      "q": 4,
+      "r": -2,
+      "cell": {
+        "layer": 2,
+        "tile": "substrate"
+      }
+    },
+    {
+      "q": 3,
+      "r": -1,
+      "cell": {
+        "layer": 2,
+        "tile": "substrate"
+      }
+    },
+    {
+      "q": 0,
+      "r": 0,
+      "cell": {
+        "layer": 2,
+        "tile": "substrate"
+      }
+    },
+    {
+      "q": 1,
+      "r": 0,
+      "cell": {
+        "layer": 2,
+        "tile": "substrate"
+      }
+    },
+    {
+      "q": 2,
+      "r": 0,
+      "cell": {
+        "layer": 2,
+        "tile": "substrate"
+      }
+    }
+  ]
+}

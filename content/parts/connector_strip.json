@@ -1,0 +1,45 @@
+{
+  "name": "Connector Strip",
+  "cells": [
+    {
+      "q": -2,
+      "r": 0,
+      "cell": {
+        "layer": 1,
+        "tile": "substrate"
+      }
+    },
+    {
+      "q": -1,
+      "r": 0,
+      "cell": {
+        "layer": 1,
+        "tile": "substrate"
+      }
+    },
+    {
+      "q": 0,
+      "r": 0,
+      "cell": {
+        "layer": 1,
+        "tile": "substrate"
+      }
+    },
+    {
+      "q": 1,
+      "r": 0,
+      "cell": {
+        "layer": 1,
+        "tile": "substrate"
+      }
+    },
+    {
+      "q": 2,
+      "r": 0,
+      "cell": {
+        "layer": 1,
+        "tile": "substrate"
+      }
+    }
+  ]
+}

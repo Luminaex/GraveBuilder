@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.3.0
+
+- The mod now ships with a handful of ready-made content instead of starting empty: six
+  starter parts in the PARTS tab (an ore vein, a deposit cluster, a shard cache, a hazard
+  pocket, a ring wall and a connector strip) and one challenge contract, "The Sunken Vault",
+  in the CUSTOM MAPS section of the Contracts list.
+
 ## v1.2.0
 
 - The PALETTE's special tiles are now read from the game's live tile table each time the
